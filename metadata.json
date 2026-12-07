@@ -1,0 +1,6 @@
+{
+  "name": "PHANEROS!™ — Step Out. Be Seen.",
+  "description": "Official digital home and commercial platform of PHANEROS!™ by The Phaneros Order Ltd. Fashion, Forms, Discoveries, Culture, and multi-industry creative ventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
